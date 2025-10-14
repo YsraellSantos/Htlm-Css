@@ -1,0 +1,85 @@
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.caixaRelative {
+    display: flex;
+    justify-content: center;
+    border: solid 1px black;
+    height: 200px;
+}
+
+.caixaRelative div {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin: 20px;
+}
+
+.caixaRelative div:nth-child(1) {
+    position: relative;
+    top: 130px;
+    right: 150px;
+    z-index: -1;
+}
+
+.caixaAbosolute {
+    display: flex;
+    justify-content: center;
+    border: solid 1px black;
+    height: 200px;
+
+    position: relative;
+
+    p {
+        width: 500px;
+    }
+}
+
+.caixaAbosolute div {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin: 20px;
+
+
+}
+
+.caixaAbosolute div:nth-child(1) {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+}
+
+
+.caixaAbosolute div:nth-child(3) {
+    position: absolute;
+    top: 20px;
+    z-index: -1;
+}
+
+.caixaAbosolute div:nth-child(4) {
+    position: absolute;
+    right: 10px;
+    top: 50px;
+
+}
+
+.fa-whatsapp {
+    font-size:50px;
+    color: #25D366;
+}
+
+footer i{
+   position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+footer h2{
+    position: fixed;
+    bottom: 10px;
+    right: 70px;
+}
+
